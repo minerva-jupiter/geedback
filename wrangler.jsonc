@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "geedback",
-  "compatibility_date": "2026-05-02",
+  "compatibility_date": "2026-07-28",
   "observability": {
     "enabled": true
   },
