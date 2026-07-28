@@ -10,13 +10,13 @@
     "deploy": "bun run build && wrangler deploy"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.35.0",
-    "@typescript-eslint/eslint-plugin": "^8.59.1",
-    "@typescript-eslint/parser": "^8.59.1",
+    "@cloudflare/vite-plugin": "^1.47.0",
+    "@typescript-eslint/eslint-plugin": "^8.65.0",
+    "@typescript-eslint/parser": "^8.65.0",
     "@vitejs/plugin-basic-ssl": "^2.3.0",
-    "eslint": "^10.3.0",
-    "typescript": "~6.0.3",
-    "vite": "^8.0.10",
-    "wrangler": "^4.87.0"
+    "eslint": "^10.8.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.1.5",
+    "wrangler": "^4.114.0"
   }
 }
